@@ -1,0 +1,21 @@
+# 커널 모듈 빌드 결과물
+*.ko
+*.o
+*.mod
+*.mod.c
+*.cmd
+.tmp_versions/
+Module.symvers
+modules.order
+
+# 단독 테스트 실행 파일 (.c 소스는 제외하지 않음)
+/tests/buttontest
+/tests/matrixtest
+/tests/buzzertest
+
+# VS Code 개인 설정
+/.vscode/
+
+# macOS 메타데이터
+.DS_Store
+._*
