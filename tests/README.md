@@ -46,7 +46,13 @@ sudo ./buzzertest pattern 1     # 패턴 1 또는 2, 신호 4번
 
 ```bash
 sudo insmod ./matrix.ko
-sudo ./matrixtest
+ls -l /dev/matrix
+sudo ./matrixtest              # 패턴 1, 2 순차 재생
+echo 1 | sudo tee /dev/matrix  # 중앙 사각형
+echo 2 | sudo tee /dev/matrix  # 입력 시작
+echo 3 | sudo tee /dev/matrix  # 성공(O)
+echo 4 | sudo tee /dev/matrix  # 실패(X)
+echo 0 | sudo tee /dev/matrix  # 전체 소등
 ```
 
-두 패턴의 화면 출력(신호, 입력 시작, 성공·실패 화면)을 차례로 확인합니다. 결과는 [매트릭스 설명서](../docs/matrix.md)를 봅니다. 
+두 가지 리듬 패턴을 순차적으로 재생하여 시각 신호, 입력 시작 표시, 성공(O) 및 실패(X) 화면을 확인합니다. 개별 명령어를 통해 각 화면의 정상 출력 여부도 확인할 수 있습니다. 자세한 동작 원리와 테스트 결과는 [매트릭스 설명서](../docs/matrix.md)를 참고합니다.
