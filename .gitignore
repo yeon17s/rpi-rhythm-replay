@@ -13,6 +13,9 @@ modules.order
 /tests/matrixtest
 /tests/buzzertest
 
+# 통합 앱 실행 파일
+/app/rhythm
+
 # VS Code 개인 설정
 /.vscode/
 
