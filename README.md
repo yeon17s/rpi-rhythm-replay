@@ -8,11 +8,11 @@ Raspberry Pi 4B에서 화면(도트 매트릭스)과 소리(액티브 버저)로
 
 | 담당 | 장치·역할 | 소스 | 설명서 |
 |------|-----------|------|--------|
-| 박서연 | 버튼 드라이버: 접점 떨림 제거, 입력 시각 기록 | `drivers/button/`, `tests/buttontest.c` | [button.md](docs/button.md) |
-| 김도현 | 액티브 버저 드라이버, 화면·소리 재생 일정, 앱 최종 통합 | `drivers/buzzer/`, `tests/buzzertest.c`, `app/rhythm.c` | [buzzer.md](docs/buzzer.md) |
-| 김정국 | 8×8 도트 매트릭스 드라이버: 시각 단서, 입력 시작·결과 표시 | `drivers/matrix/`, `tests/matrixtest.c` | [matrix.md](docs/matrix.md) |
+| 박서연 | 버튼 드라이버: 접점 떨림 제거, 입력 시각 기록 | `drivers/button/`, `tests/buttontest.c` | [button.md](docs%20/button.md) |
+| 김도현 | 액티브 버저 드라이버, 화면·소리 재생 일정, 앱 최종 통합 | `drivers/buzzer/`, `tests/buzzertest.c`, `app/rhythm.c` | [buzzer.md](docs%20/buzzer.md) |
+| 김정국 | 8×8 도트 매트릭스 드라이버: 시각 단서, 입력 시작·결과 표시 | `drivers/matrix/`, `tests/matrixtest.c` | [matrix.md](docs%20/matrix.md) |
 
-역할은 [1차 면담 설계 메모](docs/design-memo.md) 기준입니다. 각자 단독 테스트까지 맡고, 최종 타이밍 검증은 함께 합니다.
+역할은 [1차 면담 설계 메모](docs%20/design-memo.md) 기준입니다. 각자 단독 테스트까지 맡고, 최종 타이밍 검증은 함께 합니다.
 
 ## 핀 배치도
 
@@ -23,7 +23,7 @@ Raspberry Pi 4B에서 화면(도트 매트릭스)과 소리(액티브 버저)로
 | 8×8 매트릭스 (788BS) | ROW 1~8 | 4, 17, 27, 22, 10, 9, 11, 5 | 7, 11, 13, 15, 19, 21, 23, 29 |
 | 8×8 매트릭스 (788BS) | COL 1~8 (각 1 kΩ 직렬) | 18, 23, 24, 25, 8, 7, 12, 16 | 12, 16, 18, 22, 24, 26, 32, 36 |
 
-세 장치의 신호 GPIO는 겹치지 않습니다. 버튼은 3.3 V(물리 1번)와 GND(물리 39번)를 함께 씁니다. 자세한 연결은 [배선](docs/wiring.md)과 각 장치 설명서를 봅니다.
+세 장치의 신호 GPIO는 겹치지 않습니다. 버튼은 3.3 V(물리 1번)와 GND(물리 39번)를 함께 씁니다. 자세한 연결은 [배선](docs%20/wiring.md)과 각 장치 설명서를 봅니다.
 
 ## 폴더 구성
 
@@ -71,6 +71,6 @@ sudo ./rhythm 1          # 통합 앱: 패턴 1 또는 2
 
 ## 문서
 
-[1차 면담 설계 메모](docs/design-memo.md) · [배선](docs/wiring.md) · [장치 인터페이스](docs/interfaces.md) · [버튼](docs/button.md) · [도트 매트릭스](docs/matrix.md) · [액티브 버저](docs/buzzer.md) · [파일 추가 및 커밋](CONTRIBUTING.md)
+[1차 면담 설계 메모](docs%20/design-memo.md) · [배선](docs%20/wiring.md) · [장치 인터페이스](docs%20/interfaces.md) · [버튼](docs%20/button.md) · [도트 매트릭스](docs%20/matrix.md) · [액티브 버저](docs%20/buzzer.md) 
 
 설계 메모는 초기 계획입니다. 핀 배치와 장치별 동작은 각 드라이버 설명서와 실제 소스를 우선합니다.
