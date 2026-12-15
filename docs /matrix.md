@@ -157,7 +157,7 @@ misc_register()로 등록한 /dev/matrix에 write()를 호출하면 matrix_write
 # 8. 단독 테스트 프로그램 및 결과
 
     static const int rhythm_patterns[2][3] = {
-        {400, 700, 500}, {700, 400, 900}
+        {500, 1000, 500}, {1000, 500, 500}
     };
     /* 개별 출력 확인 */
     write(fd, &command, 1);
