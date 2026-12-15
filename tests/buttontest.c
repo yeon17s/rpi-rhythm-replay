@@ -51,7 +51,7 @@ static int read_timestamp(int fd, uint64_t *timestamp)
 int main(void)
 {
     const double target_ms[PRESS_COUNT - 1] = {500.0, 1000.0, 500.0};
-    const double tolerance_ms = 200.0;
+    const double tolerance_ms = 100.0;
     uint64_t timestamps[PRESS_COUNT];
     uint64_t start_ns;
     struct timespec start;

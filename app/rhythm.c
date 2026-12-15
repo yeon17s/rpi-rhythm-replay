@@ -15,7 +15,7 @@
 #define print_usage() printf("usage: %s <1-2>\n", argv[0])
 
 #define SIGNAL_MS 200           // 신호 하나의 길이
-#define TOLERANCE_MS 200        // 허용한 오차 시간
+#define TOLERANCE_MS 100        // 허용한 오차 시간
 #define INPUT_TIMEOUT_MS 5000   // 입력 시작 후 버튼 4번을 기다리는 최대 시간
 
 //신호 사이 간격 3개 (buzzertest, matrixtest와 같은 값)
